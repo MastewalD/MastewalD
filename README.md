@@ -1,28 +1,21 @@
 **Glad you found your way here.**
 
-I'm **Mastewal Degu**, a Full-Stack Developer and AI Engineer focused on building resilient products, scalable backend architectures, and intelligent software.
+I'm **Mastewal Degu** — a Full-Stack Developer & AI Engineer turning complex problems into fast, scalable software.
 
-Over the past 3+ years, I’ve built and scaled systems across e-commerce, ride-hailing, delivery, job marketplaces, and AI applications. I work across the entire stack—from designing high-throughput APIs and database schemas to crafting responsive user interfaces. Recently, my focus has been on integrating LLMs, OCR pipelines, and semantic search into production workflows.
+Over the years, I’ve built the engines behind ride-hailing apps, delivery platforms, job marketplaces and e-commerce stores. Today, I’m deep in the AI trenches—building LLM pipelines, OCR parsers and vector search systems that make everyday software smarter.
 
-**Technical Focus**
-- **Languages:** TypeScript, JavaScript, Python
-- **Frontend:** React, Next.js
-- **Backend:** Node.js, Express.js, Django
-- **Databases:** PostgreSQL, MongoDB, MySQL
-- **AI & Automation:** OpenAI, Google Gemini, Mistral AI, LLM Pipelines
-- **Cloud & DevOps:** AWS, Docker, Kubernetes
-- **Search & Observability:** OpenSearch, Grafana, Loki, Tempo, Mimir
+**The Stack**
+* **Build:** TypeScript, Python, Node.js, Express, Django, React, Next.js
+* **Data & Search:** PostgreSQL, MongoDB, MySQL, OpenSearch
+* **AI:** OpenAI, Google Gemini, Mistral AI
+* **Infra & Ops:** AWS, Docker, Kubernetes, Grafana, Loki, Tempo, Mimir
 
-**Selected Work**
-- **AI Resume & Profile Parsing:** Automated document extraction pipelines using LLMs, OCR, and strict schema validation.
-- **Mobility & Logistics Backends:** Core backend architecture and real-time distance/pricing logic for ride-hailing and delivery platforms.
-- **Marketplaces & E-Commerce:** Scalable APIs, localization services, and high-traffic platforms for job marketplaces and retail.
-- **Semantic & Vector Search:** Search infrastructure powered by OpenSearch and vector embeddings for smarter skill and entity matching.
+**What I’ve Shipped**
+* **AI Resume Engines:** Automated CV parsing and profile extraction using LLMs and strict schema validation.
+* **Real-Time Mobility:** High-throughput backends and live GPS pricing logic for ride-hailing and delivery.
+* **Smart Search:** Vector-powered search infrastructure that matches skills and data semantically.
 
-**Currently Exploring**
-- Autonomous AI agents and structured LLM workflows
-- Distributed systems and high-availability backend architecture
-- Full-stack observability and performance optimization
+**Currently Obsessed With**
+Autonomous AI agents, distributed backends, and high-availability architecture.
 
-**Let’s Connect**
-[Portfolio](https://mastwald.vercel.app/) · LinkedIn · GitHub · Telegram
+[Portfolio](https://mastwald.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mastewal-degu-75394728b/) · [Telegram](https://t.me/masted)
