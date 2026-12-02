@@ -10,11 +10,6 @@ Over the years, I’ve built the engines behind ride-hailing apps, delivery plat
 * **AI:** OpenAI, Google Gemini, Mistral AI
 * **Infra & Ops:** AWS, Docker, Kubernetes, Grafana, Loki, Tempo, Mimir
 
-**What I’ve Shipped**
-* **AI Resume Engines:** Automated CV parsing and profile extraction using LLMs and strict schema validation.
-* **Real-Time Mobility:** High-throughput backends and live GPS pricing logic for ride-hailing and delivery.
-* **Smart Search:** Vector-powered search infrastructure that matches skills and data semantically.
-
 **Currently Obsessed With**
 Autonomous AI agents, distributed backends, and high-availability architecture.
 
