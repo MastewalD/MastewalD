@@ -1,41 +1,28 @@
-# 𝑮𝒍𝒂𝒅 𝒚𝒐𝒖 𝒇𝒐𝒖𝒏𝒅 𝒚𝒐𝒖𝒓 𝒘𝒂𝒚 𝒉𝒆𝒓𝒆.
+**Glad you found your way here.**
 
-I'm **Mastewal Degu**, a Full-Stack Developer and AI Engineer who enjoys building useful products, solving interesting engineering problems, and exploring new possibilities with technology.
+I'm **Mastewal Degu**, a Full-Stack Developer and AI Engineer focused on building resilient products, scalable backend architectures, and intelligent software.
 
-With 3+ years of experience, I've worked on e-commerce, ride-hailing, delivery, job marketplace, and AI-powered applications.
+Over the past 3+ years, I’ve built and scaled systems across e-commerce, ride-hailing, delivery, job marketplaces, and AI applications. I work across the entire stack—from designing high-throughput APIs and database schemas to crafting responsive user interfaces. Recently, my focus has been on integrating LLMs, OCR pipelines, and semantic search into production workflows.
 
-I enjoy working across the stack, from designing backend systems and APIs to creating intuitive user experiences. Lately, I've been diving deeper into AI engineering and finding new ways to bring intelligence into everyday software.
+**Technical Focus**
+- **Languages:** TypeScript, JavaScript, Python
+- **Frontend:** React, Next.js
+- **Backend:** Node.js, Express.js, Django
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **AI & Automation:** OpenAI, Google Gemini, Mistral AI, LLM Pipelines
+- **Cloud & DevOps:** AWS, Docker, Kubernetes
+- **Search & Observability:** OpenSearch, Grafana, Loki, Tempo, Mimir
 
-### 𝑻𝒆𝒄𝒉𝒏𝒊𝒄𝒂𝒍 𝑭𝒐𝒄𝒖𝒔
+**Selected Work**
+- **AI Resume & Profile Parsing:** Automated document extraction pipelines using LLMs, OCR, and strict schema validation.
+- **Mobility & Logistics Backends:** Core backend architecture and real-time distance/pricing logic for ride-hailing and delivery platforms.
+- **Marketplaces & E-Commerce:** Scalable APIs, localization services, and high-traffic platforms for job marketplaces and retail.
+- **Semantic & Vector Search:** Search infrastructure powered by OpenSearch and vector embeddings for smarter skill and entity matching.
 
-**Languages:** TypeScript, JavaScript, Python
+**Currently Exploring**
+- Autonomous AI agents and structured LLM workflows
+- Distributed systems and high-availability backend architecture
+- Full-stack observability and performance optimization
 
-**Frontend:** React, Next.js
-
-**Backend:** Node.js, Express.js, Django
-
-**Databases:** PostgreSQL, MongoDB, MySQL
-
-**AI & Automation:** OpenAI, Google Gemini, Mistral AI, LLM Integration
-
-**Cloud & DevOps:** AWS, Docker, Kubernetes
-
-**Search & Observability:** OpenSearch, Grafana, Loki, Tempo, Mimir
-
-### 𝑺𝒆𝒍𝒆𝒄𝒕𝒆𝒅 𝑾𝒐𝒓𝒌
-
-- AI-powered CV processing and structured profile extraction.
-- Backend systems for ride-hailing and delivery platforms.
-- E-commerce and job marketplace applications.
-- Search infrastructure and AI-powered search capabilities.
-
-### 𝑾𝒉𝒂𝒕 𝑰'𝒎 𝑬𝒙𝒑𝒍𝒐𝒓𝒊𝒏𝒈
-
-- AI engineering and LLM-powered applications
-- AI agents and intelligent automation
-- Backend architecture and distributed systems
-- Building reliable, scalable software
-
-### 𝑳𝒆𝒕'𝒔 𝑪𝒐𝒏𝒏𝒆𝒄𝒕
-
-[Portfolio](https://mastewald.vercel.app) · [LinkedIn](https://linkedin.com/in/mastewal-degu-75394728b) · [GitHub](https://github.com/MastewalD) · [Telegram](https://t.me/mastedg)
+**Let’s Connect**
+[Portfolio](https://mastwald.vercel.app/) · LinkedIn · GitHub · Telegram
