@@ -1,54 +1,41 @@
-# Hi, I'm Mastewal Degu 👋
+# 𝑮𝒍𝒂𝒅 𝒚𝒐𝒖 𝒇𝒐𝒖𝒏𝒅 𝒚𝒐𝒖𝒓 𝒘𝒂𝒚 𝒉𝒆𝒓𝒆.
 
-### Full-Stack Developer | AI Engineer
+I'm **Mastewal Degu**, a Full-Stack Developer and AI Engineer who enjoys building useful products, solving interesting engineering problems, and exploring new possibilities with technology.
 
-I’m a Full-Stack Developer with 3+ years of experience designing, building, and maintaining production-ready applications. I specialize in developing scalable backend systems, modern web applications, and AI-powered solutions that solve real-world problems.
+With 3+ years of experience, I've worked on e-commerce, ride-hailing, delivery, job marketplace, and AI-powered applications.
 
-I enjoy working across the entire development lifecycle, from system architecture and database design to API development, cloud infrastructure, and frontend experiences.
+I enjoy working across the stack, from designing backend systems and APIs to creating intuitive user experiences. Lately, I've been diving deeper into AI engineering and finding new ways to bring intelligence into everyday software.
 
-Currently expanding my expertise in AI engineering, LLM integrations, intelligent automation, and scalable distributed systems.
+### 𝑻𝒆𝒄𝒉𝒏𝒊𝒄𝒂𝒍 𝑭𝒐𝒄𝒖𝒔
 
-### 🚀 What I Work With
+**Languages:** TypeScript, JavaScript, Python
 
-**Frontend**
-- React.js, Next.js, TypeScript, JavaScript
+**Frontend:** React, Next.js
 
-**Backend**
-- Node.js, Express.js, Python, Django, REST APIs, GraphQL
+**Backend:** Node.js, Express.js, Django
 
-**Databases & Search**
-- PostgreSQL, MySQL, MongoDB, Hasura, OpenSearch
+**Databases:** PostgreSQL, MongoDB, MySQL
 
-**AI & Integrations**
-- OpenAI, Google Gemini, Mistral AI, LLM Integration, AI-powered Search, OCR, RAG
+**AI & Automation:** OpenAI, Google Gemini, Mistral AI, LLM Integration
 
-**Cloud & DevOps**
-- AWS (Lambda, S3, SQS, SES), Docker, Kubernetes, CI/CD
+**Cloud & DevOps:** AWS, Docker, Kubernetes
 
-**Monitoring & Observability**
-- Grafana, Loki, Tempo, Mimir
+**Search & Observability:** OpenSearch, Grafana, Loki, Tempo, Mimir
 
-### 💡 What I've Built
+### 𝑺𝒆𝒍𝒆𝒄𝒕𝒆𝒅 𝑾𝒐𝒓𝒌
 
-- **AI-Powered CV Processing:** Built an automated CV-to-profile pipeline using OCR, LLMs, and structured data extraction.
-- **Job Marketplace Platforms:** Developed backend services, GraphQL APIs, database integrations, and search capabilities.
-- **Ride-Hailing & Delivery Applications:** Worked on backend systems and APIs supporting real-world transportation and delivery workflows.
-- **E-commerce Platforms:** Built full-stack applications with product management, authentication, and business logic.
+- AI-powered CV processing and structured profile extraction.
+- Backend systems for ride-hailing and delivery platforms.
+- E-commerce and job marketplace applications.
+- Search infrastructure and AI-powered search capabilities.
 
-### 🌱 Currently Exploring
+### 𝑾𝒉𝒂𝒕 𝑰'𝒎 𝑬𝒙𝒑𝒍𝒐𝒓𝒊𝒏𝒈
 
-- Advanced AI Engineering and LLM-powered applications
-- AI Agents and workflow automation
-- Scalable system architecture and distributed systems
-- Advanced Python and Django development
+- AI engineering and LLM-powered applications
+- AI agents and intelligent automation
+- Backend architecture and distributed systems
+- Building reliable, scalable software
 
-### 🤝 Let's Connect
+### 𝑳𝒆𝒕'𝒔 𝑪𝒐𝒏𝒏𝒆𝒄𝒕
 
-- **Portfolio:** https://mastewald.vercel.app
-- **LinkedIn:** https://linkedin.com/in/mastewal-degu-75394728b
-- **GitHub:** https://github.com/MastewalD
-- **Telegram:** https://t.me/mastedg
-
----
-
-*Building reliable software, solving meaningful problems, and continuously learning.*
+[Portfolio](https://mastewald.vercel.app) · [LinkedIn](https://linkedin.com/in/mastewal-degu-75394728b) · [GitHub](https://github.com/MastewalD) · [Telegram](https://t.me/mastedg)
