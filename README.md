@@ -13,4 +13,4 @@ Over the years, I’ve built the engines behind ride-hailing apps, delivery plat
 **Currently Obsessed With**
 Autonomous AI agents, distributed backends and high-availability architecture.
 
-[Portfolio](https://mastwald.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mastewal-degu-75394728b/) · [Telegram](https://t.me/masted)
+[Portfolio](https://mastwald.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mastewal-degu-75394728b/) · [Telegram](https://t.me/mastedg)
