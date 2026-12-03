@@ -1,26 +1,26 @@
 ```yaml
-# Glad you found your way here.
+# 𝙶𝚕𝚊𝚍 𝚢𝚘𝚞 𝚏𝚘𝚞𝚗𝚍 𝚢𝚘𝚞𝚛 𝚠𝚊𝚢 𝚑𝚎𝚛𝚎.
 
-name: Mastewal Degu
-role: Full-Stack Developer & AI Engineer
-focus: Turning complex problems into fast, scalable software.
+𝚗𝚊𝚖𝚎: 𝙼𝚊𝚜𝚝𝚎𝚠𝚊𝚕 𝙳𝚎𝚐𝚞
+𝚛𝚘𝚕𝚎: 𝙵𝚞𝚕𝚕-𝚂𝚝𝚊𝚌𝚔 𝙳𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛 & 𝙰𝙸 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛
+𝚏𝚘𝚌𝚞𝚜: 𝚃𝚞𝚛𝚗𝚒𝚗𝚐 𝚌𝚘𝚖𝚙𝚕𝚎𝚡 𝚙𝚛𝚘𝚋𝚕𝚎𝚖𝚜 𝚒𝚗𝚝𝚘 𝚏𝚊𝚜𝚝, 𝚜𝚌𝚊𝚕𝚊𝚋𝚕𝚎 𝚜𝚘𝚏𝚝𝚠𝚊𝚛𝚎.
 
-about: >
-  Over the years, I've built the engines behind ride-hailing apps,
-  delivery platforms, job marketplaces, and e-commerce stores.
-  Today, I'm deep in the AI trenches building LLM pipelines,
-  OCR parsers, and vector search systems that make everyday software smarter.
+𝚊𝚋𝚘𝚞𝚝: >
+  𝙾𝚟𝚎𝚛 𝚝𝚑𝚎 𝚢𝚎𝚊𝚛𝚜, 𝙸'𝚟𝚎 𝚋𝚞𝚒𝚕𝚝 𝚝𝚑𝚎 𝚎𝚗𝚐𝚒𝚗𝚎𝚜 𝚋𝚎𝚑𝚒𝚗𝚍 𝚛𝚒𝚍𝚎-𝚑𝚊𝚒𝚕𝚒𝚗𝚐 𝚊𝚙𝚙𝚜,
+  𝚍𝚎𝚕𝚒𝚟𝚎𝚛𝚢 𝚙𝚕𝚊𝚝𝚏𝚘𝚛𝚖𝚜, 𝚓𝚘𝚋 𝚖𝚊𝚛𝚔𝚎𝚝𝚙𝚕𝚊𝚌𝚎𝚜, 𝚊𝚗𝚍 𝚎-𝚌𝚘𝚖𝚖𝚎𝚛𝚌𝚎 𝚜𝚝𝚘𝚛𝚎𝚜.
+  𝚃𝚘𝚍𝚊𝚢, 𝙸'𝚖 𝚍𝚎𝚎𝚙 𝚒𝚗 𝚝𝚑𝚎 𝙰𝙸 𝚝𝚛𝚎𝚗𝚌𝚑𝚎𝚜 𝚋𝚞𝚒𝚕𝚍𝚒𝚗𝚐 𝙻𝙻𝙼 𝚙𝚒𝚙𝚎𝚕𝚒𝚗𝚎𝚜,
+  𝙾𝙲𝚁 𝚙𝚊𝚛𝚜𝚎𝚛𝚜, 𝚊𝚗𝚍 𝚟𝚎𝚌𝚝𝚘𝚛 𝚜𝚎𝚊𝚛𝚌𝚑 𝚜𝚢𝚜𝚝𝚎𝚖𝚜 𝚝𝚑𝚊𝚝 𝚖𝚊𝚔𝚎 𝚎𝚟𝚎𝚛𝚢𝚍𝚊𝚢 𝚜𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝚜𝚖𝚊𝚛𝚝𝚎𝚛.
 
-stack:
-  build: [JavaScript, TypeScript, React, Next.js, Node.js, Express, NestJS, Python, Django]
-  data_and_search: [PostgreSQL, MongoDB, MySQL, OpenSearch]
-  ai: [OpenAI, Google Gemini, Mistral AI]
-  infra_and_ops: [AWS, Docker, Grafana, Loki, Tempo, Mimir]
+𝚜𝚝𝚊𝚌𝚔:
+  𝚋𝚞𝚒𝚕𝚍: [𝙹𝚊𝚟𝚊𝚂𝚌𝚛𝚒𝚙𝚝, 𝚃𝚢𝚙𝚎𝚂𝚌𝚛𝚒𝚙𝚝, 𝚁𝚎𝚊𝚌𝚝, 𝙽𝚎𝚡𝚝.𝚓𝚜, 𝙽𝚘𝚍𝚎.𝚓𝚜, 𝙴𝚡𝚙𝚛𝚎𝚜𝚜, 𝙽𝚎𝚜𝚝𝙹𝚂, 𝙿𝚢𝚝𝚑𝚘𝚗, 𝙳𝚓𝚊𝚗𝚐𝚘]
+  𝚍𝚊𝚝𝚊_𝚊𝚗𝚍_𝚜𝚎𝚊𝚛𝚌𝚑: [𝙿𝚘𝚜𝚝𝚐𝚛𝚎𝚂𝚀𝙻, 𝙼𝚘𝚗𝚐𝚘𝙳𝙱, 𝙼𝚢𝚂𝚀𝙻, 𝙾𝚙𝚎𝚗𝚂𝚎𝚊𝚛𝚌𝚑]
+  𝚊𝚒: [𝙾𝚙𝚎𝚗𝙰𝙸, 𝙶𝚘𝚘𝚐𝚕𝚎 𝙶𝚎𝚖𝚒𝚗𝚒, 𝙼𝚒𝚜𝚝𝚛𝚊𝚕 𝙰𝙸]
+  𝚒𝚗𝚏𝚛𝚊_𝚊𝚗𝚍_𝚘𝚙𝚜: [𝙰𝚆𝚂, 𝙳𝚘𝚌𝚔𝚎𝚛, 𝙶𝚛𝚊𝚏𝚊𝚗𝚊, 𝙻𝚘𝚔𝚒, 𝚃𝚎𝚖𝚙𝚘, 𝙼𝚒𝚖𝚒𝚛]
 
-currently_obsessed_with:
-  - Autonomous AI agents
-  - Distributed backends
-  - High-availability architecture
+𝚌𝚞𝚛𝚛𝚎𝚗𝚝𝚕𝚢_𝚘𝚋𝚜𝚎𝚜𝚜𝚎𝚍_𝚠𝚒𝚝𝚑:
+  - 𝙰𝚞𝚝𝚘𝚗𝚘𝚖𝚘𝚞𝚜 𝙰𝙸 𝚊𝚐𝚎𝚗𝚝𝚜
+  - 𝙳𝚒𝚜𝚝𝚛𝚒𝚋𝚞𝚝𝚎𝚍 𝚋𝚊𝚌𝚔𝚎𝚗𝚍𝚜
+  - 𝙷𝚒𝚐𝚑-𝚊𝚟𝚊𝚒𝚕𝚊𝚋𝚒𝚕𝚒𝚝𝚢 𝚊𝚛𝚌𝚑𝚒𝚝𝚎𝚌𝚝𝚞𝚛𝚎
 ```
 
 [Portfolio](https://portfolio1-two-rose.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mastewal-degu-75394728b/) · [Telegram](https://t.me/mastedg)
