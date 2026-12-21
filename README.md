@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Mastewal Degu</h1>
 <h3 align="center">Full-Stack & Backend Developer | AI Agents · LLMs · RAG · AI Automation</h3>
 
-
 - 🌱 I’m currently learning **AI Agents, LLMs, RAG, AI automation and all the fascinating things happening in the world of AI. There's just so much to discover!**
 
 - 👨‍💻 All of my projects are available at [https://mastewald.vercel.app/](https://mastewald.vercel.app/)
